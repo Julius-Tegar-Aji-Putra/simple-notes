@@ -40,7 +40,7 @@ class _HomePageState extends State<HomePage> with SingleTickerProviderStateMixin
         elevation: 0,
         backgroundColor: AppColors.primary,
         title: const Text(
-          'SimpleDo',
+          'Simple-Notes',
           style: TextStyle(
             fontSize: 24,
             fontWeight: FontWeight.bold,
